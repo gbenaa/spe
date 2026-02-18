@@ -16,8 +16,9 @@ from .models import SpeAction, SpeObservation
 
 
 class SpeEnv(
-    EnvClient[SpeAction, SpeObservation]
+    EnvClient[SpeAction, SpeObservation, State]
 ):
+
     """
     Client for the Spe Env Environment.
 
